@@ -18,11 +18,6 @@ To control an electrical device remotely through a cloud platform using MQTT com
 - Cloud Platform such as Blynk or ThingSpeak
 - MQTT Broker / MQTT Service
 
-# Circuit Diagram
-
----
-To upload
----
 
 # Procedure
 
@@ -90,13 +85,10 @@ To upload
 6. Observe the device switching OFF.
 7. Record the commands and corresponding device states.
 
-# Program
 
-
-
-> **Note:** The above program is written for an **ESP32** using the `WiFi.h` library. Replace the Wi-Fi credentials, MQTT broker address, and MQTT topic with the values used in the laboratory setup.
 
 # Observation
+<img width="540" height="720" alt="image" src="https://github.com/user-attachments/assets/6c4087bc-ded8-4525-b468-b890e2da952e" />
 
 
 # Result
